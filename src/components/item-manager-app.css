@@ -20,6 +20,8 @@
 #h1 {
   font-size: 1.25rem;
   font-weight: 600;
+  margin-bottom: 40px;
+  margin-top: 20px;
 }
 
 #error-message{
